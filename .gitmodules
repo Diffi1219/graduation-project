@@ -1,0 +1,4 @@
+[submodule "FSeg-LLaVA"]
+	path = FSeg-LLaVA
+	url = https://github.com/Diffi1219/FSeg-LLaVA.git
+	branch = dev
